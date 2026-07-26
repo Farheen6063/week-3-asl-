@@ -1,0 +1,16 @@
+2026-07-24 14:50:09,214 - INFO - Book added: english (ISBN: 9382)
+2026-07-24 14:50:37,781 - INFO - Member added: farheen (farheen6063@gmail.com)
+2026-07-24 14:51:08,578 - ERROR - Borrow transaction failed: Book ID not found.
+2026-07-24 14:51:35,672 - ERROR - Borrow transaction failed: Member ID not found.
+2026-07-24 14:51:46,371 - ERROR - Return transaction failed: Loan record not found.
+2026-07-24 14:52:09,374 - INFO - Member 1 successfully borrowed book 1
+2026-07-24 14:52:13,728 - INFO - Book 1 returned to shelf.
+2026-07-24 14:53:42,113 - INFO - Book added: english (ISBN: 1)
+2026-07-24 14:54:10,192 - ERROR - Failed to add member: Email farheen6063@gmail.com already exists.
+2026-07-24 14:54:18,459 - INFO - Member 1 successfully borrowed book 1
+2026-07-24 14:54:24,973 - ERROR - Return transaction failed: Loan record not found.
+2026-07-26 23:00:39,685 - ERROR - Failed to add book: ISBN 1 already exists.
+2026-07-26 23:01:56,739 - INFO - Book added: urdu (ISBN: 2)
+2026-07-26 23:04:44,584 - INFO - Member added: ali (ali24@gmail.com)
+2026-07-26 23:05:27,633 - INFO - Member 2 successfully borrowed book 2
+2026-07-26 23:05:52,738 - INFO - Book 1 returned to shelf.
